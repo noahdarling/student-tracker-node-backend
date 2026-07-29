@@ -1,19 +1,18 @@
 {
   "name": "backend",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "dist/server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "ts-node ./src/app.ts --update-env",
+    "start": "node dist/server.js",
     "build": "tsc",
-    "serve": "node dist/index.js"
+    "dev": "ts-node-dev src/server.ts"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "@types/express": "^5.0.6",
     "cors": "^2.8.6",
     "dotenv": "^17.4.1",
     "express": "^5.2.1",
@@ -22,9 +21,11 @@
     "nanoid": "^5.1.7"
   },
   "devDependencies": {
+    "@types/express": "^5.0.6",
     "@types/cors": "^2.8.19",
     "@types/node": "^25.5.2",
     "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
     "typescript": "^6.0.2"
   }
 }

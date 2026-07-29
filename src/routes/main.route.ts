@@ -17,4 +17,8 @@ appRoutes.get('/students/:id', getStudent);
 appRoutes.patch('/students/:id', updateStudent);
 appRoutes.put('/students', insertStudent);
 
+appRoutes.get('/health', (req, res) => {
+  res.status(200).send('Server is healthy');
+});
+
 export default appRoutes;
