@@ -11,7 +11,7 @@ app.use(
   cors({
     origin: [
       `http://localhost:5173`,
-      `https://stuent-tracker-react-frontend-sepia.vercel.app/`,
+      `https://stuent-tracker-react-frontend-sepia.vercel.app`,
     ],
     credentials: true,
   }),
